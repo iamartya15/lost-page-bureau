@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/lost-page-bureau/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — The Page That Walked Away · The Lost Page Bureau</title>
+<meta name="description" content="This page does not exist. It walked away. The Lost Page Bureau is on the case — catch the runaway zero and find your way home.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <a class="brand" href="index.html">The Lost Page Bureau<small>Est. yesterday · We never give up</small></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibits.html">Exhibits</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="eyebrow">Case file #404 · Status: missing</p>
+    <h1>This page walked away.</h1>
+    <p class="lede">You followed a link to a place that does not exist. The page you wanted stood up, put on its coat, and left. The Bureau is on the case. In the meantime, the number below has started misbehaving too.</p>
+
+    <section class="card" aria-labelledby="wanted">
+      <span class="stamp">Wanted</span>
+      <h2 id="wanted" style="margin-top:10px">One (1) web page</h2>
+      <dl class="file">
+        <dt>Last seen</dt><dd>/exhibits/the-page-that-walked-away</dd>
+        <dt>Wearing</dt><dd>A URL that no longer fits</dd>
+        <dt>Distinguishing marks</dt><dd>Answers to “404”, hums when nervous</dd>
+        <dt>Reward</dt><dd>One (1) way home</dd>
+      </dl>
+    </section>
+
+    <p class="stage-hint"><strong>The zero in the middle keeps running away.</strong> Catch it three times and it will tell you where the page went. (Keyboard works too: Tab to the zero, press Enter.)</p>
+    <div class="stage" id="stage">
+      <div class="big404" aria-label="404">
+        <span class="four" aria-hidden="true">4</span><button class="zero-btn" id="zero" type="button" aria-label="The runaway zero. Activate to catch it.">0</button><span class="four" aria-hidden="true">4</span>
+      </div>
+      <p class="game-status" id="game-status" aria-live="polite">Times caught: 0 of 3 — it is quick, but so are you.</p>
+    </div>
+
+    <section aria-labelledby="search-h">
+      <h2 id="search-h">Or describe the page you were looking for</h2>
+      <p>The Bureau keeps a file on every page we have ever met.</p>
+      <form class="search-box" id="search-form" role="search">
+        <label class="mono" for="q" style="position:absolute;left:-9999px">Search the Bureau's files</label>
+        <input id="q" name="q" type="search" placeholder="e.g. about, exhibits, home&hellip;" autocomplete="off">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <ul class="search-results" id="results" aria-live="polite"></ul>
+    </section>
+
+    <section aria-labelledby="home-h">
+      <h2 id="home-h">Your way home</h2>
+      <p>
+        <a class="btn" id="home-btn" href="index.html">Take me home</a>
+        <button class="btn ghost" type="button" onclick="history.back()">Go back</button>
+      </p>
+      <ul class="pages">
+        <li><a href="index.html">The Front Desk</a> — home, always open.</li>
+        <li><a href="about.html">About the Bureau</a> — who we are.</li>
+        <li><a href="exhibits.html">The Exhibit Hall</a> — pages we found.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono">HTTP 404 · The Lost Page Bureau · If you are the missing page, please report to the front desk.</p>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

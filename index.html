@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/lost-page-bureau/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lost Page Bureau — We find pages that went missing</title>
+<meta name="description" content="The Lost Page Bureau tracks down web pages that wandered off. Report a missing page, browse the exhibits, or meet the Bureau.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <a class="brand" href="index.html">The Lost Page Bureau<small>Est. yesterday · We never give up</small></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibits.html">Exhibits</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="eyebrow">Case files · Open 24 hours · No page left behind</p>
+    <h1>Some pages wander off. We bring them home.</h1>
+    <p class="lede">The Lost Page Bureau is a small, stubborn office that tracks down web pages which took a wrong turn. If you followed a link and ended up nowhere, you are in the right place. That is, unless you were looking for the page below.</p>
+
+    <section class="card" aria-labelledby="today">
+      <span class="stamp">Missing — today</span>
+      <h2 id="today">Exhibit 404: The Page That Walked Away</h2>
+      <p>Our most famous case. One ordinary page, last seen minding its own business, stood up one day and walked clean off the internet. If you find it, do not chase it. It is shy.</p>
+      <p><a class="missing-link" href="exhibits/the-page-that-walked-away">See the missing page &rarr;</a></p>
+      <p class="mono" style="font-size:13px;color:var(--ink-soft)">Yes, that link is broken on purpose. It is the whole point.</p>
+    </section>
+
+    <section aria-labelledby="search-h">
+      <h2 id="search-h">Looking for a page?</h2>
+      <p>Describe it. The Bureau keeps a file on every page we have ever met.</p>
+      <form class="search-box" id="search-form" role="search">
+        <label class="mono" for="q" style="position:absolute;left:-9999px">Search the Bureau's files</label>
+        <input id="q" name="q" type="search" placeholder="e.g. about, exhibits, home&hellip;" autocomplete="off">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <ul class="search-results" id="results" aria-live="polite"></ul>
+    </section>
+
+    <section aria-labelledby="visit">
+      <h2 id="visit">While you are here</h2>
+      <ul class="pages">
+        <li><a href="about.html">About the Bureau</a> — who we are and why we exist.</li>
+        <li><a href="exhibits.html">The Exhibit Hall</a> — pages we found, framed and hung on the wall.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono">The Lost Page Bureau · Case files open to the public · If you are a missing page, please report to the front desk.</p>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
