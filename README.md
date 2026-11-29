@@ -53,3 +53,9 @@ The brief said: build an original 404 page, a real error page, with one link bro
 ## Team
 
 VitalOrbit India — Amartya Kushwaha (solo).
+
+## Live deployment (verified 29 Nov 2026)
+
+- **Live site:** https://iamartya15.github.io/lost-page-bureau/
+- **The broken link (lands on the 404 page, real HTTP 404):** https://iamartya15.github.io/lost-page-bureau/exhibits/the-page-that-walked-away
+- Verified with curl: home page returns 200; the broken route returns **HTTP 404** and serves this site's `404.html`; `style.css` and `about.html` return 200.
