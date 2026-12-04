@@ -1,5 +1,6 @@
 # The Lost Page Bureau — a 404 page people will never forget
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 **404 Hackathon (hax.baby) · Team VitalOrbit India · Built 29–30 Nov 2026, inside the hack window**
 
 ## What it is
